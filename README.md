@@ -1,6 +1,6 @@
 # calculator.python
 #calculator 
-print("enter any operation addition,substraction,division , multiplication")
+print("enter any operation addition,subtraction,division , multiplication")
 
 operation=input(" ")
 if operation=="addition":
@@ -8,7 +8,7 @@ if operation=="addition":
     num2=int(input("enter another number: "))
     result=num1+num2
     print(result)
-elif operation=="substraction":
+elif operation=="subtraction":
     num1=int(input("enter a number: "))
     num2=int(input("enter another number: "))
     result=num1-num2
@@ -25,5 +25,5 @@ elif operation=="multiplication":
     print(result)
     
 else:
-    print("input only addition,substractin, division,multiplication")
+    print("input only addition,subtractin, division,multiplication")
     
